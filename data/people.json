@@ -833,7 +833,7 @@
     "locations": [],
     "fullName": "Jai Kishan Pandey",
     "birthDate": null,
-    "sortOrder": 1,
+    "sortOrder": 2,
     "fatherName": "Lakshmi Dutt Pandey",
     "motherName": "Tulsi Devi Pandey",
     "birthPlace": "Bairati Almora",
@@ -7134,6 +7134,6 @@
     "photos": [],
     "bio": "",
     "occupation": null,
-    "sortOrder": 2
+    "sortOrder": 1
   }
 ]
