@@ -6971,14 +6971,14 @@
   },
   {
     "id": "spouse-jai",
-    "name": "Spouse Jai",
+    "name": "Sarswati",
     "gender": "F",
     "parentId": null,
     "generation": 16,
     "tree": "A",
     "unnamedPlaceholder": false,
     "notes": null,
-    "fullName": null,
+    "fullName": "Sarswati Pandey",
     "fatherName": null,
     "motherName": null,
     "spouseId": "jaikishan",
@@ -6988,8 +6988,11 @@
     "deathYear": null,
     "locations": [],
     "photos": [],
-    "bio": "",
-    "occupation": null
+    "bio": "Paternal side Khantoli ke Pant.",
+    "occupation": null,
+    "gotra": "Kashyap",
+    "birthPlace": null,
+    "audioMessages": []
   },
   {
     "id": "poonam",
