@@ -1180,7 +1180,7 @@
     ],
     "fullName": "Anand Ballabh Pandey",
     "birthDate": "1902-01-01",
-    "sortOrder": 2,
+    "sortOrder": 3,
     "fatherName": "Lakshmi Dutt Pandey",
     "motherName": "Tulsi Devi Pandey",
     "audioMessages": [],
@@ -7134,6 +7134,6 @@
     "photos": [],
     "bio": "",
     "occupation": null,
-    "sortOrder": 3
+    "sortOrder": 2
   }
 ]
