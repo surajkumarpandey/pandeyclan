@@ -1231,7 +1231,7 @@
     ],
     "fullName": "Bhola Dutt Pandey",
     "birthDate": "1912-01-01",
-    "sortOrder": 3,
+    "sortOrder": 4,
     "spouseId": "manorama",
     "fatherName": "Lakshmi Dutt Pandey",
     "motherName": "Tulsi Devi Pandey",
@@ -7133,6 +7133,7 @@
     "locations": [],
     "photos": [],
     "bio": "",
-    "occupation": null
+    "occupation": null,
+    "sortOrder": 3
   }
 ]
