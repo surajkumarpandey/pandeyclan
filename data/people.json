@@ -1071,7 +1071,7 @@
   },
   {
     "id": "gopaldutt_daughter_19",
-    "name": "Shalu",
+    "name": "Shalini",
     "gender": "F",
     "parentId": "gopaldutt",
     "generation": 18,
@@ -1084,13 +1084,14 @@
     "bio": "",
     "occupation": null,
     "locations": [],
-    "fullName": "Shalu",
+    "fullName": "Shalini",
     "fatherName": "Gopal Dutt Pandey",
     "motherName": "Hema",
     "birthDate": null,
     "birthPlace": null,
     "audioMessages": [],
-    "audioMessage": null
+    "audioMessage": null,
+    "gotra": null
   },
   {
     "id": "ashish",
