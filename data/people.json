@@ -6796,14 +6796,14 @@
   },
   {
     "id": "janaki",
-    "name": "Janaki",
+    "name": "Janaki Prasad",
     "gender": "M",
     "parentId": null,
     "generation": 18,
     "tree": "A",
     "unnamedPlaceholder": false,
     "notes": null,
-    "fullName": null,
+    "fullName": "Janaki Prasad Pandey",
     "fatherName": null,
     "motherName": null,
     "spouseId": "hema-2",
@@ -6814,7 +6814,10 @@
     "locations": [],
     "photos": [],
     "bio": "",
-    "occupation": null
+    "occupation": null,
+    "gotra": null,
+    "birthPlace": null,
+    "audioMessages": []
   },
   {
     "id": "vinitaspouse",
