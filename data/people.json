@@ -5965,9 +5965,9 @@
     "tree": "A",
     "unnamedPlaceholder": false,
     "notes": null,
-    "fullName": "Prabhat Kumar Tewadi",
+    "fullName": "Prabhat Kumar Tripathi",
     "fatherName": "Ganga Ballabh Tripathi",
-    "motherName": "Haripriya Tewadi",
+    "motherName": "Haripriya Tripathi",
     "spouseId": null,
     "audioMessage": null,
     "birthDate": null,
@@ -5979,7 +5979,8 @@
     "bio": "",
     "occupation": null,
     "sortOrder": 1,
-    "audioMessages": []
+    "audioMessages": [],
+    "gotra": null
   },
   {
     "id": "hema-2",
