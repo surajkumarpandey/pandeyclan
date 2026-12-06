@@ -5983,14 +5983,14 @@
   },
   {
     "id": "hema-2",
-    "name": "Hema",
+    "name": "Hemlata",
     "gender": "F",
     "parentId": "haripriya",
     "generation": 18,
     "tree": "A",
     "unnamedPlaceholder": false,
     "notes": null,
-    "fullName": null,
+    "fullName": "Hemlata Pandey",
     "fatherName": "Ganga Ballabh Tripathi",
     "motherName": "Haripriya Tripathi",
     "spouseId": "janaki",
@@ -6004,7 +6004,8 @@
     "bio": "",
     "occupation": null,
     "sortOrder": 0,
-    "audioMessages": []
+    "audioMessages": [],
+    "gotra": null
   },
   {
     "id": "padma",
