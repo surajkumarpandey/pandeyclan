@@ -5094,11 +5094,13 @@
     "motherName": null,
     "spouseId": "neeraj",
     "audioMessage": null,
-    "birthDate": null,
+    "birthDate": "1996-02-21",
     "birthYear": null,
     "deathYear": null,
     "locations": [],
-    "photos": [],
+    "photos": [
+      "uploads/pallavi_1797255230412.jpg"
+    ],
     "bio": "",
     "occupation": null,
     "gotra": null,
