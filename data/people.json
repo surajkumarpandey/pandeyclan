@@ -5102,14 +5102,14 @@
   },
   {
     "id": "daughter-neeraj",
-    "name": "Vamika",
+    "name": "Bhuwika",
     "gender": "F",
     "parentId": "neeraj",
     "generation": 20,
     "tree": "A",
     "unnamedPlaceholder": false,
     "notes": null,
-    "fullName": "Vamika Pant",
+    "fullName": "Bhuwika Pant",
     "fatherName": "Neeraj Pant",
     "motherName": "Pallavi Pant",
     "spouseId": null,
@@ -5122,7 +5122,8 @@
     "photos": [],
     "bio": "",
     "occupation": null,
-    "audioMessages": []
+    "audioMessages": [],
+    "gotra": null
   },
   {
     "id": "vibha",
