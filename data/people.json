@@ -4959,7 +4959,7 @@
     "motherName": "Rekha Awasthi",
     "spouseId": "mayank",
     "audioMessage": null,
-    "birthDate": null,
+    "birthDate": "1986-01-30",
     "birthYear": null,
     "deathYear": null,
     "locations": [
@@ -4972,7 +4972,9 @@
         "note": null
       }
     ],
-    "photos": [],
+    "photos": [
+      "uploads/jaya_1797255315313.jpg"
+    ],
     "bio": "",
     "occupation": "Service",
     "birthPlace": "Lucknow",
