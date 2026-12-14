@@ -5071,7 +5071,9 @@
     "birthYear": null,
     "deathYear": null,
     "locations": [],
-    "photos": [],
+    "photos": [
+      "uploads/ishaan_1797253097243.jpg"
+    ],
     "bio": "",
     "occupation": null,
     "gotra": null,
