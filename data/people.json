@@ -3372,14 +3372,14 @@
   },
   {
     "id": "basanti-devi",
-    "name": "Nandi Devi",
+    "name": "Nandi",
     "gender": "F",
     "parentId": "jaikishan",
     "generation": 17,
     "tree": "A",
     "unnamedPlaceholder": false,
     "notes": null,
-    "fullName": null,
+    "fullName": "Nandi Pandey (नबी)",
     "spouseId": null,
     "audioMessage": null,
     "birthDate": null,
@@ -3390,7 +3390,11 @@
     "bio": "",
     "occupation": null,
     "audioMessages": [],
-    "sortOrder": 2
+    "sortOrder": 2,
+    "fatherName": null,
+    "motherName": null,
+    "gotra": null,
+    "birthPlace": null
   },
   {
     "id": "jaya-devi",
