@@ -6190,7 +6190,7 @@
     "motherName": null,
     "spouseId": "harish",
     "audioMessage": null,
-    "birthDate": null,
+    "birthDate": "1956-06-14",
     "birthYear": null,
     "deathYear": null,
     "locations": [],
@@ -6199,7 +6199,7 @@
     ],
     "bio": "",
     "occupation": null,
-    "birthPlace": null,
+    "birthPlace": "Bareilly",
     "audioMessages": [],
     "gotra": "Kashysp"
   },
